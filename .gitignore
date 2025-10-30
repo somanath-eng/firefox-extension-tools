@@ -1,0 +1,7 @@
+# Firefox extension files
+*.xpi
+# Firefox profile data
+*.default-release/
+# Temporary files
+*.tmp
+*.backup
